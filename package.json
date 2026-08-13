@@ -1,0 +1,23 @@
+{
+  "name": "mas3ed-pocket-office",
+  "version": "18.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node --check server/index.js && node --check public/app.js && node --check public/auth.js",
+    "smoke": "node server/smoke.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.0",
+    "stripe": "^18.5.0",
+    "twilio": "^5.8.0",
+    "@google/genai": "latest"
+  }
+}
